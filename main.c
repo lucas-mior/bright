@@ -224,6 +224,7 @@ get_bright(Brightness *bright) {
         XCLOSE(&file, bright->file);
         return false;
     }
+
     if (r >= SIZEOF(buffer)) {
         r = SIZEOF(buffer) - 1;
     }
